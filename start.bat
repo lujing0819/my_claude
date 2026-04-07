@@ -1,0 +1,1 @@
+cc-mini --api-key sk-4cf9f15bceea4afda41607e97d7e5db7 --base-url https://dashscope.aliyuncs.com/compatible-mode/v1 --model qwen3.5-plus --provider openai  
